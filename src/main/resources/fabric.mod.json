@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "oficial1ultimate",
+  "version": "${version}",
+  "name": "Oficial1Ultimate",
+  "description": "Mod integrado de profissões, economia, cidade, empresas, perfis, missões e sistemas sociais do OFICIAL1.",
+  "authors": ["OFICIAL1"],
+  "license": "All-Rights-Reserved",
+  "environment": "server",
+  "entrypoints": {
+    "main": ["br.oficial1.ultimate.Oficial1Ultimate"]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.5",
+    "minecraft": "=26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
